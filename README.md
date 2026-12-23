@@ -19,12 +19,15 @@
 
 ## ⬇️ 下载 / Download
 
-**官网（推荐）：** https://sync.tuanzhang.site/
+**官网（推荐 / International）：** https://tacco.online/
 
-| 平台 | 要求 |
+**中文站：** https://sync.tuanzhang.site/
+
+| 平台 | 安装包直链 |
 |---|---|
-| Windows | Windows 10 / 11（64 位），安装包约 40 MB |
-| macOS | macOS 12+（Apple 芯片 / Intel），约 17–20 MB |
+| Windows 10 / 11（64 位） | [Tacco-setup.exe](https://tacco.online/Tacco-setup.exe)（约 40 MB） |
+| macOS 12+（Apple 芯片） | [Tacco_0.4.89_aarch64.dmg](https://tacco.online/Tacco_0.4.89_aarch64.dmg) |
+| macOS 12+（Intel） | [Tacco_0.4.89_x64.dmg](https://tacco.online/Tacco_0.4.89_x64.dmg) |
 
 > 🔒 隐私：本地优先，数据默认保存在你自己的电脑上；剪贴板历史自动跳过密码等敏感内容。
 
@@ -36,7 +39,7 @@
 
 ## 📄 更新日志
 
-见官网 [Changelog](https://sync.tuanzhang.site/changelog.html)。
+见[中文站 Changelog](https://sync.tuanzhang.site/changelog.html)。
 
 ---
 © 蕉太狼 · Tacco — 本仓库仅用于产品介绍与反馈，不含源代码。
